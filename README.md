@@ -1,6 +1,6 @@
 # Sahiti Gabrani
 
-My personal website has a little about me, how I like to work, and a gallery of things I’ve made.
+My personal website has a little about me, how I like to work, and a gallery of some things I’ve made recently.
 
 [Visit the live site](https://sgabrani.github.io/personal-website/)
 
